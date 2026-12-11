@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="package" method="upgrade">
+    <name>pkg_sitemap</name>
+    <packagename>sitemap</packagename>
+    <author>Feliz com Pouco</author>
+    <creationDate>2026-12</creationDate>
+    <copyright>(C) 2026 Feliz com Pouco</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>Sitemap XML (índice + páginas) para o Googlebot: com_sitemap + plg_system_sitemap.</description>
+    <scriptfile>script.php</scriptfile>
+    <blockChildUninstall>true</blockChildUninstall>
+    <files folder="packages">
+        <file type="component" id="com_sitemap">com_sitemap.zip</file>
+        <file type="plugin" id="sitemap" group="system">plg_system_sitemap.zip</file>
+    </files>
+</extension>

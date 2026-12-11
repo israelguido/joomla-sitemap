@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>plg_system_sitemap</name>
+    <author>Feliz com Pouco</author>
+    <creationDate>2026-12</creationDate>
+    <copyright>(C) 2026 Feliz com Pouco</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>PLG_SYSTEM_SITEMAP_XML_DESCRIPTION</description>
+    <namespace path="src">Joomla\Plugin\System\Sitemap</namespace>
+    <files>
+        <folder plugin="sitemap">services</folder>
+        <folder>src</folder>
+    </files>
+    <languages folder="language">
+        <language tag="en-GB">en-GB/plg_system_sitemap.ini</language>
+        <language tag="en-GB">en-GB/plg_system_sitemap.sys.ini</language>
+        <language tag="pt-BR">pt-BR/plg_system_sitemap.ini</language>
+        <language tag="pt-BR">pt-BR/plg_system_sitemap.sys.ini</language>
+    </languages>
+</extension>

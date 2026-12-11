@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="component" method="upgrade">
+    <name>com_sitemap</name>
+    <author>Feliz com Pouco</author>
+    <creationDate>2026-12</creationDate>
+    <copyright>(C) 2026 Feliz com Pouco</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>COM_SITEMAP_XML_DESCRIPTION</description>
+    <namespace path="src">Joomla\Component\Sitemap</namespace>
+
+    <files folder="site">
+        <folder>src</folder>
+    </files>
+
+    <administration>
+        <menu img="class:sitemap">COM_SITEMAP</menu>
+        <files folder="administrator">
+            <filename>access.xml</filename>
+            <filename>config.xml</filename>
+            <folder>language</folder>
+            <folder>services</folder>
+            <folder>src</folder>
+            <folder>tmpl</folder>
+        </files>
+        <languages folder="administrator/language">
+            <language tag="en-GB">en-GB/com_sitemap.ini</language>
+            <language tag="en-GB">en-GB/com_sitemap.sys.ini</language>
+            <language tag="pt-BR">pt-BR/com_sitemap.ini</language>
+            <language tag="pt-BR">pt-BR/com_sitemap.sys.ini</language>
+        </languages>
+    </administration>
+</extension>
