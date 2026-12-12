@@ -8,7 +8,7 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Administrator\Service;
+namespace IsraelGuido\Component\Sitemap\Administrator\Service;
 
 use Joomla\CMS\Component\ComponentHelper;
 use Joomla\CMS\Factory;
@@ -17,11 +17,11 @@ use Joomla\CMS\Plugin\PluginHelper;
 use Joomla\CMS\Router\Exception\RouteNotFoundException;
 use Joomla\CMS\Router\Route;
 use Joomla\CMS\Uri\Uri;
-use Joomla\Component\Sitemap\Administrator\Source\CategorySource;
-use Joomla\Component\Sitemap\Administrator\Source\ContentSource;
-use Joomla\Component\Sitemap\Administrator\Source\Slice;
-use Joomla\Component\Sitemap\Administrator\Source\SourceInterface;
-use Joomla\Component\Sitemap\Administrator\Source\SourceRegistry;
+use IsraelGuido\Component\Sitemap\Administrator\Source\CategorySource;
+use IsraelGuido\Component\Sitemap\Administrator\Source\ContentSource;
+use IsraelGuido\Component\Sitemap\Administrator\Source\Slice;
+use IsraelGuido\Component\Sitemap\Administrator\Source\SourceInterface;
+use IsraelGuido\Component\Sitemap\Administrator\Source\SourceRegistry;
 use Joomla\Database\DatabaseInterface;
 use Joomla\Event\Event;
 

@@ -14,7 +14,7 @@ use Joomla\CMS\HTML\HTMLHelper;
 use Joomla\CMS\Language\Text;
 use Joomla\CMS\Router\Route;
 
-/** @var \Joomla\Component\Sitemap\Administrator\View\Dashboard\HtmlView $this */
+/** @var \IsraelGuido\Component\Sitemap\Administrator\View\Dashboard\HtmlView $this */
 
 $status = $this->status;
 $esc    = fn ($value): string => $this->escape((string) $value);

@@ -8,9 +8,9 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Administrator\Console;
+namespace IsraelGuido\Component\Sitemap\Administrator\Console;
 
-use Joomla\Component\Sitemap\Administrator\Service\SitemapService;
+use IsraelGuido\Component\Sitemap\Administrator\Service\SitemapService;
 use Joomla\Console\Command\AbstractCommand;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Input\InputOption;

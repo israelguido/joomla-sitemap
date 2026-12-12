@@ -8,11 +8,11 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Site\View\Urlset;
+namespace IsraelGuido\Component\Sitemap\Site\View\Urlset;
 
 use Joomla\CMS\MVC\View\AbstractView;
-use Joomla\Component\Sitemap\Site\Model\UrlsetModel;
-use Joomla\Component\Sitemap\Site\View\XmlResponseTrait;
+use IsraelGuido\Component\Sitemap\Site\Model\UrlsetModel;
+use IsraelGuido\Component\Sitemap\Site\View\XmlResponseTrait;
 
 \defined('_JEXEC') or die;
 

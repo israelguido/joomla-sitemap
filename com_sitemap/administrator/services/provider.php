@@ -17,7 +17,7 @@ use Joomla\CMS\Extension\Service\Provider\MVCFactory;
 use Joomla\CMS\Extension\Service\Provider\RouterFactory;
 use Joomla\CMS\MVC\Factory\MVCFactoryInterface;
 use Joomla\CMS\Component\Router\RouterFactoryInterface;
-use Joomla\Component\Sitemap\Administrator\Extension\SitemapComponent;
+use IsraelGuido\Component\Sitemap\Administrator\Extension\SitemapComponent;
 use Joomla\DI\Container;
 use Joomla\DI\ServiceProviderInterface;
 
@@ -27,9 +27,9 @@ use Joomla\DI\ServiceProviderInterface;
 return new class () implements ServiceProviderInterface {
     public function register(Container $container): void
     {
-        $container->registerServiceProvider(new MVCFactory('\\Joomla\\Component\\Sitemap'));
-        $container->registerServiceProvider(new ComponentDispatcherFactory('\\Joomla\\Component\\Sitemap'));
-        $container->registerServiceProvider(new RouterFactory('\\Joomla\\Component\\Sitemap'));
+        $container->registerServiceProvider(new MVCFactory('\\IsraelGuido\\Component\\Sitemap'));
+        $container->registerServiceProvider(new ComponentDispatcherFactory('\\IsraelGuido\\Component\\Sitemap'));
+        $container->registerServiceProvider(new RouterFactory('\\IsraelGuido\\Component\\Sitemap'));
 
         $container->set(
             ComponentInterface::class,

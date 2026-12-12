@@ -8,12 +8,12 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Site\View;
+namespace IsraelGuido\Component\Sitemap\Site\View;
 
 use Joomla\CMS\Application\CMSApplicationInterface;
 use Joomla\CMS\Factory;
-use Joomla\Component\Sitemap\Administrator\Service\CacheManager;
-use Joomla\Component\Sitemap\Administrator\Service\SitemapDocument;
+use IsraelGuido\Component\Sitemap\Administrator\Service\CacheManager;
+use IsraelGuido\Component\Sitemap\Administrator\Service\SitemapDocument;
 
 \defined('_JEXEC') or die;
 

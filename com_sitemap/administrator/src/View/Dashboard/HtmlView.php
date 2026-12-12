@@ -8,13 +8,13 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Administrator\View\Dashboard;
+namespace IsraelGuido\Component\Sitemap\Administrator\View\Dashboard;
 
 use Joomla\CMS\Factory;
 use Joomla\CMS\Language\Text;
 use Joomla\CMS\MVC\View\HtmlView as BaseHtmlView;
 use Joomla\CMS\Toolbar\ToolbarHelper;
-use Joomla\Component\Sitemap\Administrator\Model\DashboardModel;
+use IsraelGuido\Component\Sitemap\Administrator\Model\DashboardModel;
 
 \defined('_JEXEC') or die;
 

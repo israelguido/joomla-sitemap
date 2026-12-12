@@ -8,11 +8,11 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Site\View\Index;
+namespace IsraelGuido\Component\Sitemap\Site\View\Index;
 
 use Joomla\CMS\MVC\View\AbstractView;
-use Joomla\Component\Sitemap\Site\Model\IndexModel;
-use Joomla\Component\Sitemap\Site\View\XmlResponseTrait;
+use IsraelGuido\Component\Sitemap\Site\Model\IndexModel;
+use IsraelGuido\Component\Sitemap\Site\View\XmlResponseTrait;
 
 \defined('_JEXEC') or die;
 

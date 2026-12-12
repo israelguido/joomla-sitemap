@@ -8,7 +8,7 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Site\Controller;
+namespace IsraelGuido\Component\Sitemap\Site\Controller;
 
 use Joomla\CMS\MVC\Controller\BaseController;
 use Joomla\CMS\Router\Exception\RouteNotFoundException;

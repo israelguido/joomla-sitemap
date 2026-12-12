@@ -8,11 +8,11 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Administrator\Model;
+namespace IsraelGuido\Component\Sitemap\Administrator\Model;
 
 use Joomla\CMS\MVC\Model\BaseModel;
-use Joomla\Component\Sitemap\Administrator\Service\SitemapService;
-use Joomla\Component\Sitemap\Administrator\Source\Slice;
+use IsraelGuido\Component\Sitemap\Administrator\Service\SitemapService;
+use IsraelGuido\Component\Sitemap\Administrator\Source\Slice;
 
 \defined('_JEXEC') or die;
 

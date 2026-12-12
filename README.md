@@ -71,7 +71,7 @@ Sitemap: https://www.seusite.com.br/sitemap.xml
 
 ## Novas fontes (plugins)
 
-Implemente `Joomla\Component\Sitemap\Administrator\Source\SourceInterface` (ou estenda `AbstractDatabaseSource`)
+Implemente `IsraelGuido\Component\Sitemap\Administrator\Source\SourceInterface` (ou estenda `AbstractDatabaseSource`)
 e registre no evento `onSitemapRegisterSources` (plugins dos grupos `sitemap` ou `system`):
 
 ```php
@@ -116,4 +116,3 @@ Riscos conhecidos e mitigação:
 - Multi-idioma: o warmup pelo admin/CLI gera a versão sem filtro de idioma; as versões por idioma são geradas na
   primeira requisição de cada idioma.
 - Mudança de alias de **item de menu** não muda o ETag: use "Limpar cache" depois de alterar menus.
-- Namespace `Joomla\Component\Sitemap` (pedido do projeto) fica no espaço do core; um eventual `com_sitemap` oficial colidiria.

@@ -8,7 +8,7 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Administrator\Source;
+namespace IsraelGuido\Component\Sitemap\Administrator\Source;
 
 use Joomla\Database\DatabaseInterface;
 use Joomla\Database\QueryInterface;

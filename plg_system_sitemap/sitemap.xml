@@ -5,9 +5,9 @@
     <creationDate>2026-12</creationDate>
     <copyright>(C) 2026 Feliz com Pouco</copyright>
     <license>GNU General Public License version 2 or later</license>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <description>PLG_SYSTEM_SITEMAP_XML_DESCRIPTION</description>
-    <namespace path="src">Joomla\Plugin\System\Sitemap</namespace>
+    <namespace path="src">IsraelGuido\Plugin\System\Sitemap</namespace>
     <files>
         <folder plugin="sitemap">services</folder>
         <folder>src</folder>

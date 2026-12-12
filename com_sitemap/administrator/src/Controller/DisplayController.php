@@ -8,12 +8,12 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Administrator\Controller;
+namespace IsraelGuido\Component\Sitemap\Administrator\Controller;
 
 use Joomla\CMS\Language\Text;
 use Joomla\CMS\MVC\Controller\BaseController;
 use Joomla\CMS\Router\Route;
-use Joomla\Component\Sitemap\Administrator\Service\SitemapService;
+use IsraelGuido\Component\Sitemap\Administrator\Service\SitemapService;
 
 \defined('_JEXEC') or die;
 

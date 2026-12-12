@@ -8,7 +8,7 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Site\Service;
+namespace IsraelGuido\Component\Sitemap\Site\Service;
 
 use Joomla\CMS\Component\Router\RouterInterface;
 

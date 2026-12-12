@@ -8,7 +8,7 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Component\Sitemap\Administrator\Source;
+namespace IsraelGuido\Component\Sitemap\Administrator\Source;
 
 \defined('_JEXEC') or die;
 

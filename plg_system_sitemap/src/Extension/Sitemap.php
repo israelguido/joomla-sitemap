@@ -8,7 +8,7 @@
 
 declare(strict_types=1);
 
-namespace Joomla\Plugin\System\Sitemap\Extension;
+namespace IsraelGuido\Plugin\System\Sitemap\Extension;
 
 use Joomla\Application\ApplicationEvents;
 use Joomla\Application\Event\ApplicationEvent;
@@ -22,9 +22,9 @@ use Joomla\CMS\Log\Log;
 use Joomla\CMS\Plugin\CMSPlugin;
 use Joomla\CMS\Router\Router;
 use Joomla\CMS\Router\SiteRouter;
-use Joomla\Component\Sitemap\Administrator\Console\WarmupCommand;
-use Joomla\Component\Sitemap\Administrator\Service\SitemapService;
-use Joomla\Component\Sitemap\Site\Service\SitemapRoute;
+use IsraelGuido\Component\Sitemap\Administrator\Console\WarmupCommand;
+use IsraelGuido\Component\Sitemap\Administrator\Service\SitemapService;
+use IsraelGuido\Component\Sitemap\Site\Service\SitemapRoute;
 use Joomla\Event\Event;
 use Joomla\Event\SubscriberInterface;
 
